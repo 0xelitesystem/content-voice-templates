@@ -20,10 +20,10 @@ This is opinionated voice rules with concrete do/don't examples for four specifi
 ## Files
 
 - `README.md` (this file)
-- `01-solo-founder.md`: voice for a real, named solo founder
-- `02-indie-creator.md`: voice for a creator-economy newsletter/YouTube/course brand
-- `03-technical-writer.md`: voice for docs and developer content
-- `04-anonymous-expert.md`: voice for character/persona content (Uncle Sully style)
+- [01-solo-founder.md](01-solo-founder.md): voice for a real, named solo founder
+- [02-indie-creator.md](02-indie-creator.md): voice for a creator-economy newsletter/YouTube/course brand
+- [03-technical-writer.md](03-technical-writer.md): voice for docs and developer content
+- [04-anonymous-expert.md](04-anonymous-expert.md): voice for character/persona content (Uncle Sully style)
 - `universal-anti-patterns.md`: voice mistakes that apply to all four
 - `voice-audit-template.md`: checklist to audit a piece of content against your voice
 
@@ -41,6 +41,10 @@ This is opinionated voice rules with concrete do/don't examples for four specifi
 - [readme-slop-checker](https://github.com/0xelitesystem/readme-slop-checker): catch AI slop in generated content
 - [ai-citability-scorer](https://github.com/0xelitesystem/ai-citability-scorer): score content for AI citation
 - [ai-coding-prompt-discipline](https://github.com/0xelitesystem/ai-coding-prompt-discipline): enforce these voice rules when AI writes for you
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
